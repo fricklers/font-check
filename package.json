@@ -1,0 +1,18 @@
+{
+  "name": "font-check",
+  "version": "0.3.0",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "trustedDependencies": [],
+  "scripts": {
+    "build": "bun build.ts",
+    "test:e2e": "bun run build && bun test ./test/e2e.test.ts",
+    "verify": "bun fmt --check && bun lint && bun check && bun run test:e2e && bun audit"
+  },
+  "devDependencies": {
+    "@types/bun": "1.5.0",
+    "@types/chrome": "0.3.10",
+    "playwright": "1.66.1"
+  }
+}
