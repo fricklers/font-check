@@ -24,7 +24,7 @@ The extension only gets access to a tab when you click its icon. It stores nothi
 
 ## Contributing
 
-This project does not accept contributions for now, so issues and pull requests are off. You are welcome to fork it.
+This project does not accept code contributions for now, so pull requests are off. You can report a problem as an issue, and you are welcome to fork it.
 
 ## License
 
