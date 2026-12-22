@@ -2,6 +2,8 @@
 
 A small Chrome extension that shows which font a page uses.
 
+![A card with the heading's font, size, line height, spacing, weight, color and font stack](docs/details.png)
+
 ## Install
 
 1. Download or clone this repo, install [bun](https://bun.com) 1.5 or newer, then run `bun ci && bun run build`.
@@ -13,6 +15,14 @@ After a code change, build again and press the reload icon on the extension card
 ## Use
 
 Click the toolbar icon, then point at text to see its font, size and weight. Click text for details, and click any value to copy it. Each click opens another card, so you can compare several. To leave, press "Exit font-check", Escape or the toolbar icon.
+
+Hover for a quick look:
+
+![A small tooltip under a heading that reads Fraunces, 46px, Semi Bold](docs/hover.png)
+
+Click more than one text to compare:
+
+![Two cards side by side, one for JetBrains Mono and one for Fraunces](docs/compare.png)
 
 The font shown is the first one in the page's font stack that can draw the letters you point at. Chrome does not report this, so it is measured. Two cases can be wrong: text that mixes scripts, and non-Latin text drawn by the browser's default serif or monospace font. The Google Fonts link appears when the page loads that font with a Google Fonts `<link>`. Text inside embedded frames is not inspected. A `!` on the icon means Chrome does not allow extensions on that page.
 
